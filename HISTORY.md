@@ -8,7 +8,7 @@ images are left out, and emails or token-like strings are redacted.
 ## How to pick this up again
 
 - **Repo:** https://github.com/SudipKing/Simulation-Based-Story
-- **Branch when this file was saved:** `add-history`, latest commit `b03a11b Merge pull request #5 from SudipKing/story/the-rhino-war (2026-12-09)`
+- **Branch when this file was saved:** `main` (added through the branch `add-history`), latest commit on `main` `b03a11b Merge pull request #5 from SudipKing/story/the-rhino-war (2026-12-09)`
 - **Saved on:** 2026-12-12, from 4 Claude Code session(s)
 - **Last session started:** "The Rhino War epic fantasy story" (last active 2026-12-10)
 - **Note:** at save time `The_Saga_of_Metallica_and_the_Shattered_Realm.docx` sat untracked in the repo folder (not committed). The Gemini chats the stories came from are linked in the sessions below.
