@@ -13,6 +13,7 @@ and opens into a parchment reader with chapters, themes and remembered progress.
 | Flame | *The Crucible of Three Factions* | WorldBox: Crucible of Three Factions | Year 7 – 300 |
 | Falling star | *The Covenant of Aurenvale and the Falling Star* | The Biosphere Realm (seed Gaia) | Year 0 – 200 |
 | Horn | *The Rhino War* | WorldBox: The Rhino War | Year 0 – 254 |
+| Anvil | *The Orange Banners of Khaz-Vael* | WorldBox: Dwarves vs Orcs (the Cinder Reach) | Year 10 – 151 |
 
 ## Run it
 

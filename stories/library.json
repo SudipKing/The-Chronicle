@@ -64,6 +64,19 @@
       "words": 28750,
       "file": "the-rhino-war.html",
       "download": "The_Rhino_War.docx"
+    },
+    {
+      "id": "orange-banners-of-khaz-vael",
+      "title": "The Orange Banners of Khaz-Vael",
+      "tagline": "Twenty dwarves under the mountain, twenty orcs upon the sand, and a Hand that stayed every blade for a hundred years. Then the True War, a shattered Dominion, a child queen and a red wolf, a silver sword, and an old Queen who would not call any of her wars a war.",
+      "icon": "anvil",
+      "simulation": "WorldBox: Dwarves vs Orcs (the Cinder Reach)",
+      "years": "Year 10 – 151",
+      "factions": ["dwarf", "orc", "skeleton"],
+      "seed": 151,
+      "words": 30868,
+      "file": "orange-banners-of-khaz-vael.html",
+      "download": "The_Orange_Banners_of_Khaz-Vael.docx"
     }
   ]
 }

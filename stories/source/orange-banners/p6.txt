@@ -1,0 +1,159 @@
+#B THE CODEX|Lore of the Cinder Reach|Peoples, realms, faiths and years
+
+#C The Codex of the Cinder Reach
+
+#E "Write who died and how many."
+(Note in the hand of Ther Bril, on the first leaf of his chronicle)
+
+*These notes were gathered at the back of the chronicle, so that a reader who has lost track of a name or a year can find it again. Where the ledgers of Slag Ford and the memory of the orcs disagree, the ledgers are given.*
+
+*
+
+*The Motley.* The world beyond the Reach: more than twenty lands stitched together, jungle and wood and grassland of every colour, running into one another without borders. The orcs call it *Krrath-ul-ghaz*, the place that cannot decide. Wolves come out of it in winter.
+
+*The Cinder Reach.* The desert corner at the bottom right of the Motley, where the patchwork runs out: pale sand, grey mountains and hills, a few cold creeks, and everywhere the Hell-rifts. All of this chronicle happens there.
+
+*The Hell-rifts.* Tears in the ground through which the fire beneath the world shows through. The dwarves call them the rifts, the orcs the Wounds. They wake and sleep without warning. Kharn-Barak was built over one.
+
+*The Hand.* The power that set forty souls down in the Reach in the Year 10 and laid on them the law that no one would kill for a hundred years. Called the Hand Above by the Covenant, the One Who Stays the Blade by the old orcs, and the Power That Set Us Down in the ledgers. It was lifted at the turning of the Year 101, and in its place came the Speaking: the power of the peoples to make pacts and wars.
+
+*
+
+*The Cinder-Carved.* The dwarves of the Reach. Twenty were set down north of the mountains in the Year 10. Stone-bound, patient, counters of things. Their tongue is Krag-Dûm, low and clipped and knocking, shaped to carry over water, wind and rift.
+
+*The Hell-Scarred Freehold of Khaz-Vael.* The dwarven nation. *Khaz-vael* means the deep place in the rock. Ruled by House Ash-Barrow, whose blood is known by scarred brows and a love of heavy ironwork, and whose vow is *hold the corner*. First ruler: King Thorek Ash-Barrow (Year 10 to 102). Second: Queen Valka Ember (Year 103 onward). Its banner, from about the Year 140, is orange with a single golden flame.
+
+*The Ember-Forged.* The orcs of the Reach. Twenty were set down south of the mountains in the Year 10. Fire-loving, loud and proud. Their tongue is Grathian, full of clicks and long rolling *r*s. In Grathian, *krrah* means brother, and also the boy who sat at your hearth, and the one who will take your chair.
+
+*The Ashfang Dominion.* The orc nation, Year 10 to 104. Ruled by the Blood-Ash Dynasty, who claimed their right to rule from the fire of the underworld and were given back to the rifts when they died. The orcs called the Blood-Ash kings the Crimson Orcs. Founder: King Gorruth the Scorched. Shattered in the Year 103; ended when Kharn-Barak fell at the dawn of the Year 104.
+
+*
+
+*The cities of the Freehold, in the order they were founded.* Rift-Anvil, the capital, at the meeting of hill, slope and creek (Year 10). Slag Ford, on a stony creek of old slag, the forge-heart of the Freehold and seat of Valka Ember (Year 43). Barrow Deep, among the oldest cairns, the quiet city of farmers and stone-cutters (Year 62).
+
+*The cities of the orcs, in the order they were founded.* Kharn-Barak, the capital, over a magma crack beside the creeks (Year 10). Gorruk Maw, the soldier's city on the western border (Year 32). Riftwatch, on a ridge north of Kharn-Barak looking up at the dwarven passes (Year 47). Skarn Fell, a mining town on a tongue of black glass north of the Maw (Year 63). Wolf Run, in a grassy wolf-valley north of Skarn Fell (Year 82). Grim Bone, on a hill by a strange old cairn above Skarn Fell (Year 103). Okhat, in a fold of hills at the edge of the Motley, founded by Skahra for his daughter (Year 104). Bansaor, *Saor's Seat*, at the most northern point of the Reach, founded by Ther Bril (Year 131). Pagon, in the last unexplored corner of the north-west, founded by Arone (Year 134).
+
+*The twelve cities of the Freehold in the Year 151.* Rift-Anvil, Slag Ford, Barrow Deep, Kharn-Barak, Riftwatch, Okhat, Bansaor, Gorruk Maw, Skarn Fell, Wolf Run, Grim Bone and Pagon. Every one flies the orange banner.
+
+*
+
+*The Covenant of Cinder.* The first faith of the dwarves, found by King Thorek in the Year 46 at the lip of a new rift near Rift-Anvil. It bargains with the fire beneath the world, whose name is Cinder. Its priests wear scorched leather aprons. Its rites: the *Rite of Shattered Earth*, which calls an earthquake to shatter enemy cities; and the *Rite of Shield*, which raises a shimmering barrier around dwarven soldiers.
+
+*The Way of the Iron Tusk.* The storm faith of the orcs, found by Vorgath Tusk of Riftwatch in the Year 65 after nine days in a mountain storm. It teaches that the sky is the true battlefield. Its rites: the *Rite of Roaring Skies*, which summons a thunderstorm to strike; and the *Rite of Stars*, which calls meteors down from above.
+
+*The Bone Fire Rite.* The faith of the dead, found by Kragga Bone of Skarn Fell in the Year 81 beside a fire of bone among the obsidian cairns. Its rites: the *Rite of Brew*, a black drink that brings speed and clarity; and the *Rite of Dead*, which raises skeletons to fight for the cause.
+
+*The Rune Bound Order.* The faith of law and judgment, found by Valka Ember of Slag Ford in the Year 86 in the course of her counting. Its rites: the *Rite of Order*, which summons angels to pass judgment on enemies; and *Silence*, the one dark power of the Reach, which strikes enemies unable to speak or cast any rite.
+
+*The Cinder Creed.* The old fire-reverence of the Ember-Forged, older than any of their faiths, which grants no rites. Orc children were taught to stand at the lip of a rift and count to twenty without stepping back. Some still are.
+
+*
+
+*The armies.* Every city named its soldiers for itself. The Anvil (Rift-Anvil), the Ford (Slag Ford), the Barak (Kharn-Barak), the Watch (Riftwatch), the Maw (Gorruk Maw), the Fell (Skarn Fell), the Wolf (Wolf Run), the Bone (Grim Bone), the Grim (Pagon), and the Okhat Army. When the Freehold took a city, its garrison kept the city's name: so the Watch became a dwarven army after the Year 117, and the Maw, the Fell and the Okhat marched under the orange banner at Wolf Run. The Freehold was the army raised at Kharn-Barak in the Year 110, captained by the orc Azepa.
+
+*The alliances.* The Ashen (*Ghaash*, the ash after a fire), sworn in the Year 104 between Drakkar of Gorruk Maw and Grom of Skarn Fell, joined by Okhat in the Year 122; broken in the Western Conquest. The Divine Bones, sworn in the Year 127 between Arone of Grim Bone and Zulgar of Wolf Run; ended in the Unified Conquest.
+
+*The wars.* The True War, declared by Gorruth in the Year 101, ended with the fall of Kharn-Barak in the Year 104. The Conquest of Storm, Years 115 to 117, against Riftwatch. The Western Conquest, Years 132 to 137, against Okhat and the Ashen. The Unified Conquest, Years 147 to 149, against Grim Bone and the Divine Bones.
+
+*
+
+*King Gorruth the Scorched's Wrath.* A long single-edged sword of silver quenched in creek water and rift-fire, harder than steel. Forged for Gorruth by his smith Rid. Carried by Gorruth into the charge where he died (Year 102); taken up by his son Kragga Bone; given by Kragga to his first son Oghaz to keep the flame alive; carried by Oghaz the Wrath until he died at Skarn Fell (Year 137). Its fate after that is not known.
+
+*The red wolf.* A wolf the size of a pony, with fur the colour of rust, out of the unexplored north. Red fur was found in the hands of Queen Gete (Year 122) and on the spear of King Saor (Year 125). A month after Saor's death, the people of Skarn Fell killed a giant red wolf and hung its pelt over their gate. No one knows whether it was the same one.
+
+*Azepa's hammer.* A block of grey granite on a haft of black-glass-bound wood. Twenty-five kills: nine dwarves in the True War, fifteen orcs in the conquests of the Freehold, and King Zulgar the Beast at Wolf Run (Year 148).
+
+#C The Rulers of the Reach
+
+#E "Kings made in blood, buried in dust."
+(Grathian lament)
+
+*The Hell-Scarred Freehold of Khaz-Vael.* King Thorek Ash-Barrow, Year 10 to 102, killed in battle on the border of Rift-Anvil, aged 110. Queen Valka Ember, his daughter, crowned in the field before Riftwatch early in the Year 103, aged 87; 136 years old in the Year 151, and ruler of the whole world.
+
+*The Ashfang Dominion, at Kharn-Barak.* King Gorruth the Scorched, Year 10 to 102, killed leading the charge into Rift-Anvil, aged 110. King Urgoz the Ash Walker, his grandson, crowned on the border in the twelfth month of the Year 102, aged 55; killed in the third month of the Year 103. King Morga, Urgoz's brother, crowned in the fifth month of the Year 103, aged 43; killed a month later. King Ord, their youngest brother, crowned in the tenth month of the Year 103; killed days later. The Dominion ended at the dawn of the Year 104.
+
+*Gorruk Maw.* King Drakkar, son of Gorruth, Year 103 to 125, murdered aged 98 by Ozona Steel and Eza Stone of Skarn Fell. King Duze Maw, his grandson, crowned in the third month of the Year 125, aged 16; killed on the front lines, Year 135.
+
+*Skarn Fell.* King Kragga Bone, son of Gorruth, founder of the Bone Fire Rite, Year 103; died in the ninth month on the road to Grim Bone, aged 44. King Grom, his fourth son, Year 103 to 132, aged 22 at his crowning. King Oghaz the Wrath, Kragga's first son, a foundling of the obsidian cuts, crowned in the Year 132 aged 63; killed at Skarn Fell, Year 137.
+
+*Grim Bone.* King Arone, Kragga's third son, Year 103 to 149; fled before the Freehold and was found and killed. His son Ezo ruled Pagon from the Year 134 until he was killed in its fall, Year 149.
+
+*Wolf Run.* King Zulgar the Beast, son of Gorruth, the last of the Brothers of the Ash, Year 103 to 148; killed by Azepa at Wolf Run, aged 86 or 87. He was Wolf Run's only king.
+
+*Riftwatch.* Vorgath Tusk, lord of Riftwatch and founder of the Iron Tusk, killed when the dwarves broke into the town, Year 102. King Skahra, Year 102 to 115, killed swiftly on the walls in the Conquest of Storm. King Azataz, his son, crowned aged 2 three months later; killed before the town fell in the Year 117.
+
+*Okhat.* Queen Gete, daughter of Skahra, set on the throne in the fourth month of the Year 104 aged 2, with the dwarf smith Saor as her steward; made queen of an independent city-nation by Saor in the Year 115; killed by the red wolf in the Year 122, aged 19. King Saor, Year 122 to 125, killed by the red wolf in the north. King Ther Bril, his son, crowned in the Year 125 aged 22; founded Bansaor in the Year 131; abandoned his throne and fled when Okhat fell, Year 134.
+
+#C The Counts
+
+#E "The Freehold alone is greater than all the rest together, and still the Queen asks every month whether the count is right."
+(Note of a rune-clerk of Slag Ford, Year 127)
+
+*Year 72.* The Ashfang Dominion: 317 orcs, 67 soldiers, four cities. The Freehold: 175 dwarves, 31 soldiers, three cities. Both kings 80 years old.
+
+*Year 100.* The Ashfang Dominion: 658 orcs, 293 soldiers, five cities. The Freehold: 403 dwarves, 120 soldiers, three cities. Both kings 108 years old.
+
+*Year 102.* The Anvil, 66, and the Ford, 32, charge Riftwatch, held by 20 of the Watch. The Barak, 68, charge the borders of Rift-Anvil.
+
+*Year 103, after the Shattering.* Gorruk Maw: King Drakkar, 76, with 186 orcs and 110 of the Maw. Kharn-Barak: King Urgoz, with 164 orcs and 53 of the Barak. Skarn Fell: King Kragga Bone, 44, with 97 orcs and 24 of the Fell. Riftwatch: King Skahra, 39, with 45 orcs and 7 of the Watch. Wolf Run: King Zulgar, 41, with 15 orcs and no soldiers.
+
+*Year 104.* 48 of the Anvil take Kharn-Barak, held by 13 orcs.
+
+*Year 115.* 57 of the Ford and 5 of the Freehold march on Riftwatch, held by 11 of the Watch.
+
+*Year 122.* Okhat: 28 dwarves and 2 orcs, and three soldiers.
+
+*Year 127.* The Freehold: Queen Valka, 112, with 643 dwarves and 160 soldiers (65 Anvil, 80 Ford, 8 Freehold, 6 Watch). Gorruk Maw: King Duze Maw, 19, with 215 orcs and 87 of the Maw. Skarn Fell: King Grom, 46, with 217 orcs and 60 of the Fell. Wolf Run: King Zulgar, 66, with 100 orcs and 15 of the Wolf. Grim Bone: King Arone, 48, with 59 orcs and 3 of the Bone. Okhat: King Ther Bril, 23, with 37 dwarves, 5 orcs and 4 soldiers.
+
+*Years 133 to 134.* 101 of the Ford march on Okhat, 10 of them on to Bansaor. 80 of the Anvil retake Riftwatch.
+
+*Year 137.* The Freehold: Queen Valka, 122, with 677 dwarves and 123 orcs in nine cities.
+
+*Year 147.* The Freehold: 1,047 dwarves and 194 orcs, 302 soldiers in nine cities. Wolf Run: King Zulgar, with 182 orcs and 57 of the Wolf. Grim Bone: King Arone, with 177 orcs, 23 of the Bone and 7 of the Grim at Pagon.
+
+*Year 149.* More than 300 soldiers before the gates of Grim Bone.
+
+*Year 151.* The world unified. Queen Valka Ember, 136, rules some 1,300 souls in twelve cities.
+
+#C A Timeline of the Cinder Reach
+
+#E "There is more."
+(Saying of Gorruth the Scorched)
+
+#T 10|The world begins. Twenty dwarves north of the mountains under King Thorek Ash-Barrow found Rift-Anvil; twenty orcs south of them under King Gorruth the Scorched found Kharn-Barak. The Hand forbids all killing for a hundred years.
+#T 15|Valka, daughter of Thorek, is born. She later takes the forge-name Ember.
+#T 32|Gorruth founds Gorruk Maw on the western border.
+#T 43|Rift-Anvil can grow no further; Thorek founds Slag Ford on the northern border.
+#T 46|Thorek finds the Covenant of Cinder: the Rite of Shattered Earth and the Rite of Shield.
+#T 47|Gorruth founds Riftwatch north of Kharn-Barak and gives it to Vorgath Tusk.
+#T 62|Thorek founds Barrow Deep among the oldest cairns.
+#T 63|Gorruth founds Skarn Fell on a flow of black glass north of Gorruk Maw.
+#T 65|Vorgath Tusk finds the Way of the Iron Tusk: the Rite of Roaring Skies and the Rite of Stars.
+#T 72|First count. Orcs 317 (67 soldiers); dwarves 175 (31 soldiers). Both kings are 80.
+#T 81|Kragga Bone of Skarn Fell finds the Bone Fire Rite: the Rite of Brew and the Rite of Dead.
+#T 82|Gorruth founds Wolf Run north of Skarn Fell and gives it to his son Zulgar.
+#T 86|Valka Ember of Slag Ford finds the Rune Bound Order: the Rite of Order and Silence.
+#T 100|Second count. Orcs 658 (293 soldiers); dwarves 403 (120 soldiers). Both kings are 108.
+#T 101|The Hand is lifted and the Speaking begins. In the tenth month Gorruth declares the True War.
+#T 102|The Anvil and the Ford charge Riftwatch; Vorgath Tusk is killed and Skahra holds the town. The Barak charge Rift-Anvil. In the tenth month Gorruth and Thorek are both killed on the border. Urgoz the Ash Walker, 55, is crowned two months later.
+#T 103|Valka Ember, 87, is crowned Queen. Ther Bril, son of the dwarf smith Saor, is born at Riftwatch. The Dominion shatters into Kharn-Barak, Gorruk Maw, Skarn Fell, Riftwatch and Wolf Run. Urgoz is killed in the third month, Morga a month after his crowning in the fifth, Ord days after his in the tenth. Kragga Bone founds Grim Bone and dies on the road to it in the ninth month; Grom takes Skarn Fell and Arone takes Grim Bone.
+#T 104|At dawn 48 of the Anvil take Kharn-Barak from its last 13 orcs. Azepa lays down his hammer. The Ashfang Dominion ends. Skahra founds Okhat for his daughter Gete, aged 2, with the dwarf Saor as steward. Drakkar and Grom swear the Ashen.
+#T 110|Valka rebuilds Kharn-Barak and raises its army, the Freehold, under Azepa.
+#T 115|Valka declares war on Riftwatch. Skahra is killed swiftly. Saor makes Okhat a city-nation under Queen Gete. Azataz, 2, is crowned in Riftwatch and later killed.
+#T 117|Riftwatch falls to the Freehold: the Conquest of Storm.
+#T 122|Queen Gete goes for a walk in the north and is killed by a wolf with red fur. Saor becomes King of Okhat and joins the Ashen.
+#T 125|Drakkar is murdered by Ozona Steel and Eza Stone of Skarn Fell; Duze Maw, 16, is crowned. Saor is killed by the red wolf in the north; Ther Bril, 22, is crowned. A month later Skarn Fell celebrates killing a giant red wolf.
+#T 127|Arone and Zulgar swear the Divine Bones. The great count is taken.
+#T 131|Ther Bril founds Bansaor at the most northern point.
+#T 132|Grom dies; Oghaz the Wrath, 63, takes Skarn Fell and Gorruth's silver sword. Valka declares war on Okhat; the Maw and the Fell join it: the Western Conquest.
+#T 133|The Freehold breaks into Gorruk Maw. The Fell and the Wolf march on Riftwatch. The Ford, 101 strong, marches on Okhat.
+#T 134|Okhat and Bansaor fall without a blow; Ther Bril flees. Arone founds Pagon under his son Ezo. Oghaz takes Riftwatch; 80 of the Anvil retake it and Eza Stone is killed.
+#T 135|Duze Maw and Ozona Steel are killed. Gorruk Maw falls.
+#T 137|Skarn Fell is surrounded by the Anvil, the Ford and the Freehold. Oghaz the Wrath is killed. The Western Conquest ends: 677 dwarves and 123 orcs under Valka.
+#T 140|About this year the orange banner with the golden flame is raised over every city of the Freehold.
+#T 147|1,047 dwarves and 194 orcs; 302 soldiers. Valka declares war on Grim Bone: the Unified Conquest.
+#T 148|Wolf Run is surrounded by the Maw, the Watch, the Fell and the Okhat; the Ford and the Anvil end it. Azepa kills King Zulgar the Beast, his twenty-fifth.
+#T 149|King Arone flees Grim Bone and is found and killed. Pagon falls and Ezo is killed. The Unified Conquest ends.
+#T 150|Ther Bril comes home to Okhat and joins its army at 47.
+#T 151|The world is one. Every city flies the orange banner. Queen Valka Ember, 136, rules some 1,300 souls.
+#T 153|Ther Bril, vice captain of the Okhat Army, finishes his chronicle.
