@@ -30,7 +30,9 @@
     comet: { label: 'Falling star', svg:
       `<g ${S}><circle cx="22" cy="42" r="11"/><path d="M17 38 l3 2 M24 47 l3 -1 M25 36 l1 3" stroke-width="2"/><path d="M30 34 L54 10 M33 41 L58 20 M26 30 L44 8" stroke-width="2.4"/><path d="M8 58 H56" stroke-width="2"/><path d="M14 58 l3 -5 l4 3 l4 -6 l5 5 l3 -4 l4 7" stroke-width="1.8"/></g>` },
     horn: { label: 'Horn', svg:
-      `<g ${S}><path d="M14 54 C24 52 32 44 37 33 C41 23 45 15 52 7 C53 22 50 37 42 47 C35 54 25 56 14 54 Z"/><path d="M30 34 L41 40 M36 22 L46 27" stroke-width="2.2"/><path d="M8 58 H56" stroke-width="2"/></g>` }
+      `<g ${S}><path d="M14 54 C24 52 32 44 37 33 C41 23 45 15 52 7 C53 22 50 37 42 47 C35 54 25 56 14 54 Z"/><path d="M30 34 L41 40 M36 22 L46 27" stroke-width="2.2"/><path d="M8 58 H56" stroke-width="2"/></g>` },
+    grass: { label: 'Winter grass', svg:
+      `<g ${S}><path d="M32 50 C32 34 33 20 37 8"/><path d="M30 50 C27 36 21 25 12 19"/><path d="M34 50 C38 38 45 30 54 26"/><path d="M27 50 C23 43 18 39 11 37 M38 50 C42 45 47 42 53 41" stroke-width="2.2"/><path d="M6 54 Q14 48 22 52 Q32 47 42 52 Q50 48 58 54"/><path d="M12 60 H52" stroke-width="1.8"/></g>` }
   };
 
   function svg(name, size) {
