@@ -77,6 +77,19 @@
       "words": 30868,
       "file": "orange-banners-of-khaz-vael.html",
       "download": "The_Orange_Banners_of_Khaz-Vael.docx"
+    },
+    {
+      "id": "winter-grass",
+      "title": "The Winter Grass",
+      "tagline": "Four hearths around a strip of moss that everyone marched across: wolves on the ice, capybaras in the river, goats in the high shade, monkeys in the sun. Three falling stones, seventy-four pumpkins, four gods and what each one costs, and a wolf sent out at the end to count who is left.",
+      "icon": "grass",
+      "simulation": "WorldBox: The Winter Grass",
+      "years": "Year 4 – 150",
+      "factions": ["wolf", "capybara", "goat", "monkey"],
+      "seed": 150,
+      "words": 45066,
+      "file": "winter-grass.html",
+      "download": "The_Winter_Grass.docx"
     }
   ]
 }

@@ -14,6 +14,7 @@ and opens into a parchment reader with chapters, themes and remembered progress.
 | Falling star | *The Covenant of Aurenvale and the Falling Star* | The Biosphere Realm (seed Gaia) | Year 0 – 200 |
 | Horn | *The Rhino War* | WorldBox: The Rhino War | Year 0 – 254 |
 | Anvil | *The Orange Banners of Khaz-Vael* | WorldBox: Dwarves vs Orcs (the Cinder Reach) | Year 10 – 151 |
+| Winter grass | *The Winter Grass* | WorldBox: Wolves, Capybaras, Goats and Monkeys | Year 4 – 150 |
 
 ## Run it
 
@@ -59,8 +60,8 @@ Or write the entry by hand in `stories/library.json`:
 }
 ```
 
-Emblems: `bow sword crown shield tower tree skull flame anvil scroll dragon moon comet horn`.
-Peoples for cover art: `elf human dwarf orc croc cat skeleton pumpkin unicorn rhino`.
+Emblems: `bow sword crown shield tower tree skull flame anvil scroll dragon moon comet horn grass`.
+Peoples for cover art: `elf human dwarf orc croc cat skeleton pumpkin unicorn rhino wolf capybara goat monkey`.
 
 ### From the story markup
 
@@ -92,6 +93,12 @@ The Rhino War is built from `stories/source/rhino-war/` (p8 is the lore codex):
 
 ```bash
 node tools/build-stories.js the-rhino-war stories/source/rhino-war/p1.txt stories/source/rhino-war/p2.txt stories/source/rhino-war/p3.txt stories/source/rhino-war/p4.txt stories/source/rhino-war/p5.txt stories/source/rhino-war/p6.txt stories/source/rhino-war/p7.txt stories/source/rhino-war/p8.txt
+```
+
+The Winter Grass is built from `stories/source/winter-grass/` (p8 is the epilogue and lore codex):
+
+```bash
+node tools/build-stories.js winter-grass stories/source/winter-grass/p1.txt stories/source/winter-grass/p2.txt stories/source/winter-grass/p3.txt stories/source/winter-grass/p4.txt stories/source/winter-grass/p5.txt stories/source/winter-grass/p6.txt stories/source/winter-grass/p7.txt stories/source/winter-grass/p8.txt
 ```
 
 ## About the art
